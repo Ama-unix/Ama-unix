@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="342" viewBox="0 0 1120 342" role="img" aria-labelledby="title desc">
+<title id="title">Selected production engineering impact</title>
+<desc id="desc">ARIA discovery coverage: over one billion professional profiles; JOW: over two million monthly sessions and 200 thousand app installations; Tabiblib: over 20 thousand registered physicians; over 40 web applications and 20 automation pipelines delivered.</desc>
+<g transform="translate(16 16)">
+<rect width="348" height="147" rx="11" fill="#191827" stroke="#413a59"/>
+<rect x="1" y="17" width="3" height="50" rx="1.5" fill="#bbaaff"/>
+<text x="22" y="55" fill="#cdc0ff" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="43" letter-spacing="-1">1B+</text>
+<text x="22" y="92" fill="#f1effb" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">Professional profiles</text>
+<text x="22" y="118" fill="#b4acc9" font-family="Arial, Helvetica, sans-serif" font-size="15">ARIA talent discovery coverage</text>
+</g>
+<g transform="translate(386 16)">
+<rect width="348" height="147" rx="11" fill="#191827" stroke="#413a59"/>
+<rect x="1" y="17" width="3" height="50" rx="1.5" fill="#8877d8"/>
+<text x="22" y="55" fill="#cdc0ff" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="43" letter-spacing="-1">2M+</text>
+<text x="22" y="92" fill="#f1effb" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">Monthly sessions</text>
+<text x="22" y="118" fill="#b4acc9" font-family="Arial, Helvetica, sans-serif" font-size="15">JOW media ecosystem</text>
+</g>
+<g transform="translate(756 16)">
+<rect width="348" height="147" rx="11" fill="#191827" stroke="#413a59"/>
+<rect x="1" y="17" width="3" height="50" rx="1.5" fill="#8877d8"/>
+<text x="22" y="55" fill="#cdc0ff" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="43" letter-spacing="-1">200K+</text>
+<text x="22" y="92" fill="#f1effb" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">Mobile installations</text>
+<text x="22" y="118" fill="#b4acc9" font-family="Arial, Helvetica, sans-serif" font-size="15">JOW iOS &amp; Android</text>
+</g>
+<g transform="translate(16 179)">
+<rect width="348" height="147" rx="11" fill="#191827" stroke="#413a59"/>
+<rect x="1" y="17" width="3" height="50" rx="1.5" fill="#8877d8"/>
+<text x="22" y="55" fill="#cdc0ff" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="43" letter-spacing="-1">20K+</text>
+<text x="22" y="92" fill="#f1effb" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">Registered physicians</text>
+<text x="22" y="118" fill="#b4acc9" font-family="Arial, Helvetica, sans-serif" font-size="15">Tabiblib healthcare platform</text>
+</g>
+<g transform="translate(386 179)">
+<rect width="348" height="147" rx="11" fill="#191827" stroke="#413a59"/>
+<rect x="1" y="17" width="3" height="50" rx="1.5" fill="#8877d8"/>
+<text x="22" y="55" fill="#cdc0ff" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="43" letter-spacing="-1">40+</text>
+<text x="22" y="92" fill="#f1effb" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">Full-stack web apps</text>
+<text x="22" y="118" fill="#b4acc9" font-family="Arial, Helvetica, sans-serif" font-size="15">Delivered to production</text>
+</g>
+<g transform="translate(756 179)">
+<rect width="348" height="147" rx="11" fill="#191827" stroke="#413a59"/>
+<rect x="1" y="17" width="3" height="50" rx="1.5" fill="#8877d8"/>
+<text x="22" y="55" fill="#cdc0ff" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="43" letter-spacing="-1">20+</text>
+<text x="22" y="92" fill="#f1effb" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">Automation pipelines</text>
+<text x="22" y="118" fill="#b4acc9" font-family="Arial, Helvetica, sans-serif" font-size="15">Production n8n workflows</text>
+</g>
+</svg>

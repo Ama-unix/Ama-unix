@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="350" viewBox="0 0 1120 350" role="img" aria-labelledby="title desc">
+<title id="title">Amine Medjber — AI and LLM Engineer, Agentic Systems Architect, CTO</title>
+<desc id="desc">15 plus years in technology. Production AI systems, agentic automation and SaaS product engineering.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1120" y2="350" gradientUnits="userSpaceOnUse"><stop stop-color="#10121f"/><stop offset=".58" stop-color="#171627"/><stop offset="1" stop-color="#221b3b"/></linearGradient>
+  <linearGradient id="accent" x1="48" y1="0" x2="1072" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#7c6dee"/><stop offset=".55" stop-color="#a995ff"/><stop offset="1" stop-color="#5f4ca7"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#8474e9" stop-opacity=".19"/><stop offset="1" stop-color="#8474e9" stop-opacity="0"/></radialGradient>
+  <clipPath id="clip"><rect x="1" y="1" width="1118" height="348" rx="13"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect x="1" y="1" width="1118" height="348" rx="13" fill="url(#bg)" stroke="#38344a"/>
+<rect x="1" y="1" width="1118" height="3" fill="url(#accent)"/>
+<ellipse cx="940" cy="170" rx="225" ry="197" fill="url(#halo)"/>
+<g fill="none" stroke="#a698ed" stroke-width="1" opacity=".09">
+<path d="M730 0V350M780 0V350M830 0V350M880 0V350M930 0V350M980 0V350M1030 0V350M1080 0V350"/>
+<path d="M710 50H1120M710 100H1120M710 150H1120M710 200H1120M710 250H1120M710 300H1120"/>
+</g>
+<g transform="translate(938 174)">
+<circle r="130" stroke="#605783" stroke-opacity=".35" fill="none"/>
+<circle r="97" stroke="#8c7dc6" stroke-opacity=".45" fill="none" stroke-dasharray="3 7"/>
+<circle r="68" stroke="#8575bf" stroke-opacity=".32" fill="none"/>
+<path d="M0-128 A128 128 0 0 1 111 64 M0 128 A128 128 0 0 1 -111-64" stroke="#a191ff" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<g fill="none" stroke="#9d8aee" stroke-width="1.5" stroke-opacity=".76">
+<path d="M0-36V-98 M31-18L85-49 M31 18L85 49 M0 36V98 M-31 18L-85 49 M-31-18L-85-49"/>
+</g>
+<g fill="#1a192c" stroke="#8b7bd1" stroke-width="1.6">
+<circle cy="-98" r="8"/><circle cx="85" cy="-49" r="8"/><circle cx="85" cy="49" r="8"/>
+<circle cy="98" r="8"/><circle cx="-85" cy="49" r="8"/><circle cx="-85" cy="-49" r="8"/>
+</g>
+<rect x="-35" y="-35" width="70" height="70" transform="rotate(45)" rx="9" fill="#252139" stroke="#b5a5ff" stroke-width="1.8"/>
+<path d="M-18 0L0-18L18 0L0 18Z" fill="#a898ff" opacity=".9"/>
+<circle cx="0" cy="-128" r="4" fill="#e4ddff"/>
+<circle cx="111" cy="64" r="4" fill="#e4ddff"/>
+<circle cx="-111" cy="-64" r="4" fill="#e4ddff"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="48" y="55" font-size="15" font-weight="700" letter-spacing="2.1" fill="#b7aaf8">ARTIFICIAL INTELLIGENCE &amp; SOFTWARE ENGINEERING</text>
+<text x="46" y="132" font-size="64" font-weight="700" letter-spacing="-2" fill="#f4f2ff">Amine Medjber</text>
+<text x="49" y="186" font-size="33" font-weight="700" letter-spacing="-.5" fill="#c4b8ff">AI &amp; LLM Engineer</text>
+<text x="49" y="225" font-size="25" fill="#e3def5">Agentic Systems Architect · Co-Founder &amp; CTO</text>
+<path d="M49 253H688" stroke="#544b70" stroke-width="1"/>
+<text x="49" y="286" font-size="19" font-weight="700" fill="#f1edff">15+ years in technology</text>
+<text x="49" y="313" font-size="16" fill="#b9b2cf">Production AI systems · Enterprise software · Product architecture</text>
+</g>
+</g>
+</svg>
