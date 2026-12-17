@@ -1,666 +1,392 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:5B21B6,100:7C3AED&height=240&section=header&text=Amine%20Medjber&fontSize=56&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=Software%20Engineering%20%7C%20AI%20%26%20Product%20Architecture&descSize=16&descAlignY=56" alt="Amine Medjber"/>
+![Amine Medjber — AI and LLM Engineer, Agentic Systems Architect, Co-Founder and CTO](./assets/hero.svg)
 
-<a href="https://github.com/Ama-unix">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=1000&color=A78BFA&center=true&vCenter=true&width=760&lines=Co-Founder+%26+CTO+%7C+15%2B+Years+in+Tech;AI+Engineer+%7C+LLM+%26+Agentic+Automation;Full-Stack+Engineer+%7C+SaaS+Architecture;Building+Production-Grade+Software+Products" alt="Professional roles"/>
-</a>
+[![Case Studies](./assets/work.svg)](https://elvaz.agency/references)
+[![Portfolio](./assets/portfolio.svg)](https://amine.app/)
+[![LinkedIn](./assets/linkedin.svg)](https://www.linkedin.com/in/amine-medjber-it-digital/)
+[![Contact](./assets/contact.svg)](mailto:contact@elvaz.tech)
 
-<br/>
+**Algiers, Algeria · Remote-first · International collaboration**
 
-[![ESGI](https://img.shields.io/badge/ESGI-Bachelor%20in%20IT%20Security-4338CA?style=flat-square&logo=googlescholar&logoColor=white)](https://www.esgi.fr/)
-[![HIMI](https://img.shields.io/badge/HIMI-Systems%20%26%20Networks-5B21B6?style=flat-square&logo=bookstack&logoColor=white)](https://amine.app/)
-[![Location](https://img.shields.io/badge/Algiers-Algeria%20%7C%20Remote-6D28D9?style=flat-square&logo=googlemaps&logoColor=white)](https://www.google.com/maps/search/Algiers+Algeria)
-
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-312E81?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://amine.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-4338CA?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amine-medjber-it-digital/)
-[![Email](https://img.shields.io/badge/Email-5B21B6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@elvaz.tech)
-[![GitHub](https://img.shields.io/badge/GitHub-6D28D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ama-unix)
-
-<br/>
-
-[![Profile Views](https://komarev.com/ghpvc/?username=Ama-unix&label=PROFILE+VIEWS&color=6D28D9&style=flat-square)](https://github.com/Ama-unix)
-[![Followers](https://img.shields.io/github/followers/Ama-unix?label=FOLLOWERS&style=flat-square&color=5B21B6&logo=github&logoColor=white)](https://github.com/Ama-unix?tab=followers)
-[![Stars](https://img.shields.io/github/stars/Ama-unix?label=STARS&style=flat-square&color=4338CA&logo=github&logoColor=white)](https://github.com/Ama-unix?tab=repositories)
+[Wedey](https://wedey.ai/) &nbsp;·&nbsp; [Elvaz](https://elvaz.agency/) &nbsp;·&nbsp; [GitHub](https://github.com/Ama-unix) &nbsp;·&nbsp; [ADPList Mentor](https://adplist.org/mentors/amine-medjber)
 
 </div>
 
 ---
 
-## About Me
+## AI-first engineering. Built for production.
 
-I'm **Amine Medjber**, a software engineer, AI engineer, product architect and technology leader with **15+ years of experience** designing and delivering production-grade software.
+I'm **Amine Medjber**, an **AI / LLM Engineer, Agentic Systems Architect, Full-Stack Engineer and CTO** with more than **15 years in technology**, building software products and leading engineering teams across AI, SaaS, enterprise applications, mobile and digital infrastructure.
 
-As Co-Founder & CTO of **[Wedey](https://wedey.ai/)** and **[Elvaz](https://elvaz.agency/)**, I operate at the intersection of software architecture, applied artificial intelligence and product engineering. I build complete systems, from early MVPs to scalable SaaS platforms, autonomous AI agents, enterprise applications and mobile products.
+I specialize in turning artificial intelligence into working products: **autonomous multi-agent systems, RAG, MCP-powered architectures, conversational AI, fine-tuning, intelligent automation and full-stack software** that integrates with real business workflows.
 
-My engineering approach prioritizes **architecture, maintainability, observability, security and measurable product impact**.
+As Co-Founder & CTO of **[Wedey](https://wedey.ai/)** and **[Elvaz](https://elvaz.agency/)**, I bring together AI engineering, system design, product thinking and technical leadership — from initial requirements to production infrastructure and ongoing delivery.
 
-- **AI & LLM Engineering:** autonomous agents, multi-agent systems, RAG, MCP and AI-powered automation.
-- **Full-Stack Engineering:** TypeScript, React, Next.js, Node.js, Python and PostgreSQL.
-- **Product Architecture:** multi-tenant SaaS, API-first platforms, Stripe billing and mobile applications.
-- **Infrastructure & Security:** self-hosted environments, Docker, CI/CD, monitoring, data protection and disaster recovery.
-- **Technical Leadership:** engineering team management, architecture reviews, product roadmaps and mentoring.
+**My focus is not just integrating a model. It is architecting the entire system around it.**
 
-<div align="center">
-
-| Experience | Production Impact | Technical Leadership |
-| :---: | :---: | :---: |
-| **15+ years** in technology | **40+** full-stack web applications delivered | **12–16** developers managed |
-| **20+** production automation pipelines | **2M+** monthly media sessions on JOW | **33** ADPList mentoring sessions |
-
-</div>
-
-### Open To
-
-Senior engineering, AI/LLM engineering, product architecture, technical leadership, fractional CTO engagements, SaaS development and long-term remote collaborations.
+- **AI & LLM Engineering:** agents, tool use, model integration, retrieval, structured responses and applied model adaptation.
+- **Product & Systems Architecture:** API-first design, multi-tenant SaaS, data platforms, asynchronous workflows and scalable delivery.
+- **Production Engineering:** monitoring, automated testing, security, data protection, backups and infrastructure operations.
+- **Technical Leadership:** engineering teams, architecture decisions, product strategy, mentorship and delivery ownership.
 
 ---
 
-## Tech Stack
+## Selected production impact
 
-<div align="center">
+![Production impact: ARIA discovery coverage of 1 billion plus professional profiles; JOW 2 million plus monthly sessions and 200 thousand plus mobile installs; Tabiblib over 20 thousand registered physicians; 40 plus web applications and 20 plus production automation pipelines](./assets/impact.svg)
 
-### Languages
+| Engineering leadership | Delivery | Community |
+| :--: | :--: | :--: |
+| **15+ years** in technology | **33 published** client case studies | **33** ADPList mentoring sessions |
+| **12–16** developers managed | **12** 24/7 digital radio stations | **990 minutes** of mentorship |
 
-[![Languages](https://skillicons.dev/icons?i=ts,js,python,java,php,html,css&theme=dark)](https://skillicons.dev)
-
-### Frontend
-
-[![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind,astro,figma&theme=dark)](https://skillicons.dev)
-
-### Backend & Databases
-
-[![Backend](https://skillicons.dev/icons?i=nodejs,postgres,supabase,prisma&theme=dark)](https://skillicons.dev)
-
-### Cloud, DevOps & Tooling
-
-[![Cloud and DevOps](https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,jenkins,ansible,linux,git,github,vercel&theme=dark&perline=10)](https://skillicons.dev)
-
-<br/>
-
-[![Anthropic](https://img.shields.io/badge/Claude-312E81?style=flat-square&logo=anthropic&logoColor=white)](https://www.anthropic.com/)
-[![OpenAI](https://img.shields.io/badge/OpenAI-4338CA?style=flat-square&logo=openai&logoColor=white)](https://openai.com/)
-[![LangChain](https://img.shields.io/badge/LangChain-5B21B6?style=flat-square&logo=langchain&logoColor=white)](https://www.langchain.com/)
-[![n8n](https://img.shields.io/badge/n8n-6D28D9?style=flat-square&logo=n8n&logoColor=white)](https://n8n.io/)
-[![Stripe](https://img.shields.io/badge/Stripe-4338CA?style=flat-square&logo=stripe&logoColor=white)](https://stripe.com/)
-[![Playwright](https://img.shields.io/badge/Playwright-5B21B6?style=flat-square&logo=playwright&logoColor=white)](https://playwright.dev/)
-[![Bubble](https://img.shields.io/badge/Bubble-6D28D9?style=flat-square&logo=bubble&logoColor=white)](https://bubble.io/)
-
-</div>
+*Figures represent documented results from products and client projects. ARIA's profile figure describes discovery coverage, not the number of profiles processed or stored.*
 
 ---
 
-## AI / ML Expertise
+## Artificial Intelligence & LLM Engineering
 
-| Domain | Proficiency | Details |
-| :--- | :---: | :--- |
-| Agentic AI | **Production** | Autonomous multi-agent architectures, orchestration, tool calling and agent collaboration |
-| Large Language Models | **Production** | Claude, OpenAI, Mistral and DeepSeek integrations, prompt engineering and fine-tuning |
-| Retrieval-Augmented Generation | **Applied** | Context-aware retrieval, grounding and domain-specific knowledge integration |
-| Model Context Protocol | **Production** | MCP servers, tool integration and agent-powered engineering environments |
-| Conversational AI | **Production** | Voice and video interviews, structured dialogue and automated assessment |
-| AI Automation | **Production** | n8n, API integrations, webhooks, CRM automation and multi-step workflows |
-| Intelligent Document Processing | **Applied** | Extraction, classification and structured information processing |
-| Machine Learning & Data Science | **Applied** | Predictive scoring, matching, analytical pipelines and data-driven decision support |
+### Applied engineering expertise
 
----
+| Domain | Engineering scope |
+| :-- | :-- |
+| **Agentic AI** | Autonomous agents, multi-step execution, task delegation, multi-agent coordination and business-process orchestration |
+| **LLM application engineering** | Claude, OpenAI, Mistral and DeepSeek integrations; prompt engineering, contextual reasoning and tool-enabled applications |
+| **Context engineering** | Model context design, prompt organization, relevant knowledge retrieval, conversation context and tool selection |
+| **Retrieval-augmented generation** | RAG, knowledge grounding, domain information retrieval and context-aware assistants |
+| **Model customization** | Fine-tuning, prompt optimization, domain adaptation and integration of specialized LLM behavior |
+| **Model Context Protocol** | MCP servers, tool interfaces, agent-integrated engineering environments and external system connectivity |
+| **Multimodal & conversational AI** | Voice and video AI interviews, structured assessment workflows and intelligent conversations |
+| **Intelligent document processing** | Document understanding, information extraction, transformation and workflow automation |
+| **Machine learning & data science** | Predictive scoring, matching systems, analytics pipelines and data-driven decision support |
+| **AI automation engineering** | Production workflows, CRM integrations, API orchestration, webhooks and asynchronous multi-stage processes |
+| **LLM-powered product engineering** | SaaS architecture, authentication, subscription models, structured workflows and production integration |
+| **AI-assisted software development** | Coordinated engineering agents, reusable engineering skills, testing workflows and verification controls |
 
-## Featured Projects
+### Documented AI technology stack
+
+| Layer | Technologies |
+| :-- | :-- |
+| **Foundation models & APIs** | [Claude](https://www.anthropic.com/) · [OpenAI](https://openai.com/) · [Mistral AI](https://mistral.ai/) · [DeepSeek](https://www.deepseek.com/) |
+| **Agents & protocols** | [LangChain](https://www.langchain.com/) · [Model Context Protocol](https://modelcontextprotocol.io/) · Multi-agent architectures · RAG · Prompt engineering |
+| **Automation & integration** | [n8n](https://n8n.io/) · Make · Zapier · REST APIs · Webhooks · CRM integrations |
+| **AI application layer** | Python · TypeScript · Node.js · Next.js · React |
+| **Data & platform** | PostgreSQL · Supabase · Prisma · API-first SaaS architecture |
+| **Delivery & infrastructure** | Docker · Kubernetes · Linux · AWS · Azure · CI/CD · Playwright |
+
+### Advanced AI engineering ecosystem
+
+Reference technologies for advanced AI system design, architecture research and technical evaluation. My documented applied technology stack is listed above.
 
 <details open>
-<summary><strong>Wedey / ARIA — Autonomous AI Recruitment Platform</strong></summary>
+<summary><strong>Foundation models, reasoning and open-weight LLMs</strong></summary>
 
-<br/>
+- **Model ecosystems:** Claude, OpenAI GPT, Gemini, DeepSeek, Mistral, Qwen, Llama and Gemma.
+- **Architecture considerations:** transformer models, mixture-of-experts, long-context inference, reasoning models and multimodal foundation models.
+- **Integration patterns:** structured outputs, function calling, streaming, model routing, fallback strategies and token-budget optimization.
+- **Model gateways:** [LiteLLM](https://docs.litellm.ai/), OpenRouter and provider-compatible APIs.
 
-End-to-end recruitment SaaS powered by ARIA, an autonomous recruitment intelligence agent designed to automate talent discovery, outreach, interviews and candidate ranking.
+</details>
 
-| Attribute | Details |
-| :--- | :--- |
-| **Stack** | Next.js, TypeScript, Prisma, PostgreSQL, Supabase, Claude, DeepSeek, RAG, MCP, n8n, Docker, Stripe |
-| **Scale** | Talent discovery coverage of **1B+ professional profiles** and **16+ languages** |
-| **Performance** | Multi-stage automated recruitment pipeline; closed-beta production release |
-| **Security** | EU-hosted infrastructure, data encryption, backups, monitoring and isolated staging |
-| **Impact** | Unified job optimization, talent discovery, outreach, AI interviews and predictive shortlisting |
-| **Repository** | Source not publicly linked · [Product](https://wedey.ai/) |
+<details open>
+<summary><strong>Agent frameworks, orchestration and agent interoperability</strong></summary>
 
-**Engineering scope:** Designed a five-stage autonomous recruitment platform, with standardized interview scoring, predictive matching across seven dimensions, candidate lifecycle management and subscription-based SaaS monetization.
+- [LangGraph](https://docs.langchain.com/) — stateful agent orchestration and durable workflows.
+- [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/) — tools, handoffs, guardrails and tracing.
+- [PydanticAI](https://ai.pydantic.dev/), CrewAI and Microsoft AutoGen / Agent Framework.
+- [MCP](https://modelcontextprotocol.io/) and agent-to-agent interoperability (A2A).
+- Supervisor-worker architectures, planning, memory, human-in-the-loop approvals, tool-call validation, retries and recovery.
+- Context engineering, multi-agent collaboration, agent evaluation and secure execution boundaries.
+
+</details>
+
+<details open>
+<summary><strong>Model training, fine-tuning and post-training</strong></summary>
+
+- **Core frameworks:** [PyTorch](https://pytorch.org/), [Hugging Face Transformers](https://huggingface.co/docs/transformers/), Datasets, Tokenizers and Accelerate.
+- **Efficient adaptation:** [PEFT](https://huggingface.co/docs/peft/), LoRA, QLoRA, Unsloth, Axolotl and LLaMA-Factory.
+- **Post-training:** [TRL](https://huggingface.co/docs/trl/), supervised fine-tuning (SFT), preference optimization (DPO), reward modeling and GRPO.
+- **Distributed training:** PyTorch FSDP, DeepSpeed, DDP, mixed precision, gradient accumulation and checkpointing.
+- **Data and experiment quality:** dataset curation, instruction tuning, synthetic data generation, train/evaluation splits, Weights & Biases and MLflow.
+- **Model efficiency:** quantization, smaller model distillation, memory budgeting and evaluation of cost-quality trade-offs.
 
 </details>
 
 <details>
-<summary><strong>JOW — Multichannel Digital Media Platform</strong></summary>
+<summary><strong>RAG, vector search and knowledge engineering</strong></summary>
 
-<br/>
-
-Complete digital transformation of a traditional media operation into a modern web, mobile and streaming ecosystem.
-
-| Attribute | Details |
-| :--- | :--- |
-| **Stack** | Web and mobile engineering, Bubble, AzuraCast, streaming infrastructure, AI-assisted content workflows |
-| **Scale** | **200K+** mobile installations and **2M+** monthly sessions across JOW platforms |
-| **Performance** | Continuous digital radio broadcasting and automated content distribution |
-| **Security** | Backup infrastructure, operational alerts and service continuity controls |
-| **Impact** | **12** automated digital radio stations, web platform and iOS/Android applications |
-| **Repository** | Source not publicly linked · [Case studies](https://elvaz.agency/references) |
-
-**Engineering scope:** Architected and rebuilt the technology stack, introduced AI-assisted radio programming and content automation, built mobile and web experiences, and led cross-functional technical operations.
+- **Knowledge pipelines:** LangChain, LlamaIndex, Haystack, document ingestion, chunking and metadata enrichment.
+- **Vector and search infrastructure:** pgvector, Qdrant, Weaviate, Milvus, Pinecone and Elasticsearch / OpenSearch.
+- **Retrieval methods:** dense and sparse embeddings, semantic search, BM25, hybrid retrieval and cross-encoder reranking.
+- **Advanced patterns:** query decomposition, query rewriting, multi-hop retrieval, hierarchical retrieval and GraphRAG.
+- **Knowledge reliability:** citations, access-controlled retrieval, grounding, source freshness and retrieval evaluation.
 
 </details>
 
 <details>
-<summary><strong>Tabiblib — Digital Healthcare SaaS Platform</strong></summary>
+<summary><strong>High-performance inference and model serving</strong></summary>
 
-<br/>
-
-Two interconnected healthcare platforms serving patients and medical professionals across Algeria.
-
-| Attribute | Details |
-| :--- | :--- |
-| **Stack** | Web and native iOS/Android applications, SaaS architecture, real-time appointment workflows |
-| **Scale** | **20K+** registered physicians across medical specialties |
-| **Performance** | Real-time appointment availability, digital waiting rooms and patient workflows |
-| **Security** | Reported ANPDP certification and electronic signature workflows |
-| **Impact** | Patient booking, clinical records, practice management and white-label clinic solutions |
-| **Repository** | Source not publicly linked · [Case studies](https://elvaz.agency/references) |
-
-**Engineering scope:** Delivered patient-facing and professional-facing products, including appointment management, electronic medical records, prescriptions, clinician scheduling and multi-tier commercial offerings.
+- **Serving engines:** [vLLM](https://docs.vllm.ai/), [SGLang](https://docs.sglang.ai/), NVIDIA TensorRT-LLM, llama.cpp and Ollama.
+- **Infrastructure:** GPU-aware containers, CUDA, Docker, Kubernetes and scalable API endpoints.
+- **Inference efficiency:** continuous batching, KV-cache management, prefix caching, quantization, speculative decoding and streaming.
+- **Performance measurement:** time to first token, tokens per second, throughput, GPU memory usage, latency percentiles and cost per request.
+- **Deployment considerations:** model isolation, autoscaling, routing, reliability, fallback providers and secure access.
 
 </details>
 
 <details>
-<summary><strong>Renault Group — E-Reputation Intelligence Dashboard</strong></summary>
+<summary><strong>LLMOps, evaluation, observability and AI safety</strong></summary>
 
-<br/>
-
-Web and mobile reputation intelligence platform that transforms brand monitoring and sentiment data into actionable information.
-
-| Attribute | Details |
-| :--- | :--- |
-| **Stack** | Web and mobile applications, analytical data pipelines, sentiment scoring |
-| **Scale** | Enterprise automotive brand-monitoring use case |
-| **Performance** | Scheduled reports, sentiment tracking and crisis alerts |
-| **Security** | Implementation details not publicly disclosed |
-| **Impact** | Reported decisive contribution to winning the client pitch |
-| **Repository** | Source not publicly linked · [Case studies](https://elvaz.agency/references) |
-
-**Engineering scope:** Delivered a unified monitoring interface with brand sentiment scores ranging from −5 to +5, reporting workflows and a dedicated analytics pipeline.
+- **Tracing and observability:** [Langfuse](https://langfuse.com/), LangSmith, Arize Phoenix and OpenTelemetry.
+- **Evaluation:** [Ragas](https://docs.ragas.io/), DeepEval, promptfoo, model-graded evaluations and curated regression datasets.
+- **Experiment management:** MLflow, Weights & Biases, prompt versioning, model comparison and reproducible configuration.
+- **Reliability metrics:** task success, groundedness, retrieval relevance, tool-call correctness, structured-output compliance and latency/cost.
+- **Security:** prompt injection resistance, least-privilege tool access, input/output validation, PII protection, secrets management and audit trails.
+- **Delivery:** automated evaluation gates, canary testing, monitoring and controlled rollout of model or prompt changes.
 
 </details>
 
 <details>
-<summary><strong>LEGION — AI Engineering & Multi-Agent Orchestration</strong></summary>
+<summary><strong>Multimodal, voice AI and intelligent document pipelines</strong></summary>
 
-<br/>
-
-Internal engineering platform designed to coordinate AI-assisted software development through a structured, tool-enabled agent ecosystem.
-
-| Attribute | Details |
-| :--- | :--- |
-| **Stack** | MCP, LLM integrations, multi-agent orchestration, engineering skill library |
-| **Scale** | Internal engineering platform supporting daily development workflows |
-| **Performance** | Automated code, testing and verification coordination |
-| **Security** | Implementation details not publicly disclosed |
-| **Impact** | Centralized quality controls and repeatable AI-assisted engineering workflows |
-| **Repository** | No public repository linked |
-
-**Engineering scope:** Built an agent orchestration platform with MCP tooling, reusable engineering skills and quality checks to support development, testing and delivery.
+- **Speech and realtime:** Whisper-family ASR, streaming speech-to-text, text-to-speech, voice activity detection and LiveKit Agents.
+- **Multimodal models:** vision-language models, image understanding, document analysis and structured extraction.
+- **Document processing:** OCR, Docling, Unstructured, PDF parsing, layout-aware extraction and schema validation.
+- **Conversational systems:** interruptions, turn detection, context persistence, real-time dialogue and structured interview evaluation.
+- **Application patterns:** voice agents, intelligent customer support, media workflows, knowledge assistants and autonomous back-office automation.
 
 </details>
 
 <details>
-<summary><strong>Brandt Foot — World Cup Prediction Application</strong></summary>
+<summary><strong>AI-assisted software engineering</strong></summary>
+
+- **Agentic development tools:** Claude Code, OpenAI Codex, Gemini CLI and Cursor.
+- **Engineering patterns:** multi-agent delegation, specification-driven development, repo-aware context, code generation, automated testing and review.
+- **Tool interfaces:** MCP, structured tool calls, reusable agent capabilities and controlled development environments.
+- **Quality gates:** linting, type checks, end-to-end testing, dependency review, performance checks and production readiness verification.
+
+</details>
+
+---
+
+## Selected AI & software projects
+
+<details open>
+<summary><strong>ARIA — Autonomous AI Recruitment Intelligence | Wedey</strong></summary>
 
 <br/>
 
-Engagement-focused mobile application created for Brandt during the 2022 FIFA World Cup.
+[**wedey.ai**](https://wedey.ai/) · Co-Founder & CTO · AI SaaS
 
-| Attribute | Details |
-| :--- | :--- |
-| **Stack** | Mobile application, prediction and scoring system, Google authentication |
-| **Scale** | Tens of thousands of reported participants |
-| **Performance** | Delivered in **3 weeks** |
-| **Security** | Google authentication; further details not publicly disclosed |
-| **Impact** | Interactive brand engagement campaign with daily and overall rewards |
-| **Repository** | Source not publicly linked · [Case studies](https://elvaz.agency/references) |
+A multi-stage autonomous recruitment intelligence platform designed to connect job requirements, talent discovery, candidate outreach, AI interviews and predictive shortlist generation.
 
-**Engineering scope:** Implemented the competition workflow, match prediction engine, points system and participant experience around a time-sensitive international sporting event.
+| Dimension | Implementation |
+| :-- | :-- |
+| **Agentic architecture** | Job optimization → discovery → outreach → AI interviews → predictive shortlist |
+| **AI layer** | LLM integrations, RAG, MCP, AI-assisted interviews and automated candidate assessment |
+| **Application layer** | Next.js, TypeScript, Prisma, Supabase, PostgreSQL, n8n and Stripe |
+| **Scale** | Discovery coverage of **1B+ professional profiles**, support for **16+ languages** |
+| **Evaluation** | STAR-based interview assessment and predictive ranking across seven dimensions |
+| **Production** | Europe-hosted closed-beta environment, encryption, backups, monitoring and isolated staging |
+
+**Engineering contribution:** end-to-end SaaS architecture, agent workflow design, product engineering, data integration and infrastructure delivery.
 
 </details>
 
 <details>
-<summary><strong>Fifty4 — Automated YouTube Media Intelligence</strong></summary>
+<summary><strong>LEGION — MCP-Powered AI Engineering Platform</strong></summary>
 
 <br/>
 
-Automated media-monitoring platform for collecting and analysing trending YouTube content.
+An internal platform for coordinating AI-assisted development around reusable engineering skills, tool integrations and repeatable quality controls.
 
-| Attribute | Details |
-| :--- | :--- |
-| **Stack** | Python, API integrations, Slack, Zapier and webhooks |
-| **Scale** | Daily collection of trending content and channel analytics |
-| **Performance** | Automated recurring collection, ranking and reporting |
-| **Security** | API-key-based integration |
-| **Impact** | Reduced manual media-monitoring and reporting workflows |
-| **Repository** | Source not publicly linked · [Case studies](https://elvaz.agency/references) |
+| Dimension | Implementation |
+| :-- | :-- |
+| **Core architecture** | MCP server, multi-agent orchestration and reusable engineering capabilities |
+| **Engineering workflows** | Development coordination, testing, verification and engineering knowledge management |
+| **Purpose** | Improve repeatability, technical consistency and delivery quality across software projects |
 
-**Engineering scope:** Designed collection, analytics and reporting workflows, including a dashboard, channel rankings, integration endpoints and automated data distribution.
+**Engineering contribution:** internal platform design, agent orchestration and engineering workflow integration.
 
 </details>
 
 <details>
-<summary><strong>SLB — Corporate Media Monitoring Platform</strong></summary>
+<summary><strong>JOW — AI-Assisted Media & Streaming Infrastructure</strong></summary>
 
 <br/>
 
-Automated corporate monitoring solution for collecting, organizing and reporting media coverage.
+A complete transformation of a traditional media operation into a multi-channel digital platform.
 
-| Attribute | Details |
-| :--- | :--- |
-| **Stack** | Automated data collection, keyword monitoring, reporting and exports |
-| **Scale** | **60–80** media sources |
-| **Performance** | Automated keyword-based collection and article-level reporting |
-| **Security** | Implementation details not publicly disclosed |
-| **Impact** | Centralized media intelligence delivered through a subscription service |
-| **Repository** | Source not publicly linked · [Case studies](https://elvaz.agency/references) |
+| Dimension | Result |
+| :-- | :-- |
+| **Applications** | Web and native iOS / Android experiences |
+| **AI & automation** | AI-assisted radio programming, automated content delivery and media workflows |
+| **Infrastructure** | 12 continuous digital radio stations, streaming systems and monitoring |
+| **Impact** | **200K+ mobile installations** and **2M+ monthly sessions** across JOW platforms |
 
-**Engineering scope:** Developed monitoring workflows, article reporting and multi-format exports for ongoing corporate media analysis.
+**Engineering contribution:** technical architecture, web and mobile platform rebuild, streaming infrastructure, AI-assisted automation and engineering leadership.
 
 </details>
 
 <details>
-<summary><strong>Stimulatestd — SaaS for 3D Artists</strong></summary>
+<summary><strong>Tabiblib — Healthcare SaaS & Digital Patient Journey</strong></summary>
 
 <br/>
 
-Cloud-based platform for ordering, managing and reviewing professional 3D rendering projects.
+Two interconnected products for patients and medical practitioners, including native mobile applications, digital appointment booking and clinical workflow management.
 
-| Attribute | Details |
-| :--- | :--- |
-| **Stack** | AWS, SaaS architecture, browser-based 3D viewer |
-| **Scale** | Multi-step rendering request and project management workflows |
-| **Performance** | Interactive 360-degree render visualization |
-| **Security** | Client account access; further details not publicly disclosed |
-| **Impact** | Centralized rendering orders, progress tracking and credit management |
-| **Repository** | Source not publicly linked · [Case studies](https://elvaz.agency/references) |
+| Dimension | Result |
+| :-- | :-- |
+| **Product architecture** | Patient platform, practitioner platform and clinic solutions |
+| **Core workflows** | Real-time appointments, electronic records, prescriptions and digital waiting rooms |
+| **Scale** | **20K+ registered physicians** across medical specialties |
+| **Data protection** | Reported ANPDP certification and electronic signature workflows |
 
-**Engineering scope:** Delivered client onboarding, render requests, status tracking, 3D visualization and a credit-based SaaS workflow.
+**Engineering contribution:** product delivery, multi-sided application workflows and healthcare platform design.
 
 </details>
 
 <details>
-<summary><strong>Allégorie Group — Freelancer Marketplace</strong></summary>
+<summary><strong>Renault Group — Reputation Intelligence & Analytics</strong></summary>
 
 <br/>
 
-Marketplace connecting employers with independent professionals through a structured project and bidding workflow.
+Web and mobile enterprise intelligence platform for brand monitoring, sentiment analysis and reputation reporting.
 
-| Attribute | Details |
-| :--- | :--- |
-| **Stack** | Marketplace architecture, search, bidding and payment workflows |
-| **Scale** | Two-sided employer and freelancer ecosystem |
-| **Performance** | Category- and location-based discovery |
-| **Security** | Secure payment workflows as described in the case study |
-| **Impact** | Simplified project publishing, proposals, payments and reviews |
-| **Repository** | Source not publicly linked · [Case studies](https://elvaz.agency/references) |
-
-**Engineering scope:** Implemented the end-to-end marketplace lifecycle, from project creation and discovery to proposals, payments and reputation management.
+- Built analytical data workflows, brand tracking and a sentiment score from −5 to +5.
+- Delivered reports, alerts and dedicated web and mobile experiences.
+- The platform was reported to have played a decisive role in winning the client pitch.
 
 </details>
 
 <details>
-<summary><strong>American Chamber of Commerce — Institutional Web Platform</strong></summary>
+<summary><strong>Fifty4 & SLB — Automated Media Intelligence</strong></summary>
 
 <br/>
 
-Institutional web experience for the American Chamber of Commerce in Algeria.
+Automated media collection and intelligence workflows designed to reduce repetitive monitoring and reporting tasks.
 
-| Attribute | Details |
-| :--- | :--- |
-| **Stack** | Web development, content architecture, conversion-oriented UX |
-| **Scale** | Institutional website serving members and prospective partners |
-| **Performance** | Published landing pages and membership discovery workflows |
-| **Security** | Implementation details not publicly disclosed |
-| **Impact** | Digital presentation of the chamber, its members and membership benefits |
-| **Repository** | Source not publicly linked · [Case studies](https://elvaz.agency/references) |
-
-**Engineering scope:** Delivered the institutional experience, including member visibility, news, organizational content and the membership acquisition journey.
+- Python-based YouTube tracking, channel rankings, automated reports and API integrations for Fifty4.
+- Automated keyword-based monitoring across **60–80 media sources** for SLB.
+- Structured outputs, reporting workflows, webhooks and integration channels.
 
 </details>
 
 <details>
-<summary><strong>Algerian Union Bank — Multilingual Banking Website</strong></summary>
+<summary><strong>Additional enterprise and product engineering work</strong></summary>
 
 <br/>
 
-Trilingual institutional banking website for Algerian Union Bank in Mauritania.
-
-| Attribute | Details |
-| :--- | :--- |
-| **Stack** | Webflow, multilingual content, responsive and RTL web design |
-| **Scale** | French, English and Arabic content across banking audiences |
-| **Performance** | Multilingual navigation and structured product discovery |
-| **Security** | Public informational website; implementation details not disclosed |
-| **Impact** | Accessible presentation of banking services, branches and mobile banking |
-| **Repository** | Source not publicly linked · [Case studies](https://elvaz.agency/references) |
-
-**Engineering scope:** Delivered multilingual information architecture, right-to-left Arabic support and clearly structured retail, business and Islamic finance content.
+| Project | Engineering scope |
+| :-- | :-- |
+| **Brandt Foot** | Mobile prediction application delivered in three weeks for the 2022 World Cup |
+| **Stimulatestd** | SaaS render-ordering platform with cloud infrastructure and 360° visualization |
+| **Algerian Union Bank** | Banking website supporting French, English and Arabic RTL content |
+| **Allégorie Group** | Two-sided freelancer marketplace with project and payment workflows |
+| **American Chamber of Commerce** | Institutional web experience and membership acquisition journey |
 
 </details>
 
 <div align="center">
 
-[![Explore Case Studies](https://img.shields.io/badge/Explore%2033%20Published%20Case%20Studies-5B21B6?style=for-the-badge&logo=readme&logoColor=white)](https://elvaz.agency/references)
+[![Explore Client Case Studies](./assets/work.svg)](https://elvaz.agency/references)
+
+**33 published client case studies across multiple industries.**
 
 </div>
 
 ---
 
-## Experience
+## Software Engineering & Infrastructure
 
-### Co-Founder & Chief Technology Officer — [Wedey](https://wedey.ai/)
+| Area | Stack |
+| :-- | :-- |
+| **Languages** | TypeScript · JavaScript · Python · SQL |
+| **Frontend** | Next.js · React · Tailwind CSS · Astro |
+| **Backend** | Node.js · REST APIs · Webhooks · API-first services |
+| **Data** | PostgreSQL · Supabase · Prisma |
+| **SaaS engineering** | Authentication · Multi-tenancy · Stripe · Billing · Subscription management |
+| **Cloud & DevOps** | Docker · Kubernetes · AWS · Azure · Linux · Ansible · Jenkins |
+| **Testing & quality** | Playwright · End-to-end testing · CI/CD · Architecture reviews |
+| **Security** | OWASP · Network security · Vulnerability assessment · Encryption · Monitoring · Backups |
+| **Workflow automation** | n8n · Make · Zapier · API integrations |
+| **Mobile & product** | iOS · Android · FlutterFlow · Figma · UX/UI · Product roadmaps |
 
-**Apr 2025 – Present** · Estonia / Remote
+---
 
-Leading the technology and product architecture of an AI-powered recruitment SaaS platform.
+## Professional Experience
 
-- Architected ARIA, an autonomous multi-stage recruitment intelligence agent.
-- Designed full-stack SaaS infrastructure, candidate pipelines, AI interviews, scoring and monetization.
-- Established European production infrastructure with monitoring, backups, encryption and isolated staging.
-- Led product and engineering decisions across AI, application development and deployment.
+### Co-Founder & CTO — [Wedey](https://wedey.ai/)
 
-![AI Engineering](https://img.shields.io/badge/AI%20Engineering-312E81?style=flat-square) ![LLM](https://img.shields.io/badge/LLM%20%26%20MCP-4338CA?style=flat-square) ![SaaS](https://img.shields.io/badge/SaaS%20Architecture-5B21B6?style=flat-square) ![Technical Leadership](https://img.shields.io/badge/Technical%20Leadership-6D28D9?style=flat-square)
+**April 2025 – Present · AI / Recruitment SaaS**
 
-<br/>
+Architecting and delivering ARIA, a multi-stage autonomous AI recruitment system with discovery, outreach, interviews and candidate assessment. Leading technical decisions across LLM integration, data, product architecture, cloud infrastructure and production delivery.
 
-### Co-Founder & Chief Technology Officer — [Elvaz](https://elvaz.agency/)
+### Co-Founder & CTO — [Elvaz](https://elvaz.agency/)
 
-**Apr 2025 – Present** · Estonia / Remote
+**April 2025 – Present · International Software Engineering**
 
-Leading engineering delivery for an international digital product and software development agency.
-
-- Delivering SaaS, enterprise web applications, mobile products and AI automation systems.
-- Defining scalable technical architectures and product delivery strategies.
-- Supporting client transformation across Europe, North America, MENA and beyond.
-- Leading technical execution across a portfolio of **33 published case studies**.
-
-![Product Engineering](https://img.shields.io/badge/Product%20Engineering-312E81?style=flat-square) ![Full Stack](https://img.shields.io/badge/Full%20Stack-4338CA?style=flat-square) ![Automation](https://img.shields.io/badge/AI%20Automation-5B21B6?style=flat-square) ![CTO](https://img.shields.io/badge/CTO-6D28D9?style=flat-square)
-
-<br/>
-
-### Chief Technology Officer — JOW
-
-**Aug 2020 – Oct 2023** · Algeria
-
-Led the complete digital transformation of a national media platform.
-
-- Rebuilt the web and mobile technology stack.
-- Designed **12** automated digital radio stations and an AI-assisted content engine.
-- Scaled the media ecosystem to **2M+ monthly sessions** and **200K+ app installations**.
-- Led technical operations, infrastructure, UX/UI and engineering teams.
-
-![Mobile Engineering](https://img.shields.io/badge/Mobile%20Engineering-312E81?style=flat-square) ![Media Infrastructure](https://img.shields.io/badge/Media%20Infrastructure-4338CA?style=flat-square) ![System Design](https://img.shields.io/badge/System%20Design-5B21B6?style=flat-square)
-
-<br/>
-
-### Chief Technology Officer — Allégorie Group / Dusens Group
-
-**2019 – 2023** · Algeria
-
-Established and led the agency's technology department, supporting enterprise clients and strategic digital products.
-
-- Managed a technical team of **12–16 developers**.
-- Defined technical architecture, DevOps practices and development standards.
-- Led projects for Renault Group, Brandt, Faderco, IFRI and other major brands.
-- Delivered analytics platforms, media intelligence systems and digital applications.
-
-![Engineering Management](https://img.shields.io/badge/Engineering%20Management-312E81?style=flat-square) ![DevOps](https://img.shields.io/badge/DevOps-4338CA?style=flat-square) ![Enterprise Applications](https://img.shields.io/badge/Enterprise%20Applications-5B21B6?style=flat-square)
-
-<br/>
+Leading the delivery of AI products, SaaS platforms, business applications, mobile software and applied automation for international clients, with a portfolio of 33 published case studies.
 
 ### AI Engineer & Automation Architect — [Independent](https://www.malt.fr/profile/aminemedjber1)
 
-**2016 – Present** · Remote
+**2016 – Present · Remote**
 
-Designing and delivering production-grade AI, SaaS and workflow automation systems for international clients.
+Delivered 40+ full-stack web applications and 20+ production n8n pipelines. Built and integrated AI agents, LLM workflows, RAG, document processing, media automation and business-system integrations.
 
-- Delivered **40+ full-stack web applications** and **20+ production n8n automation pipelines**.
-- Integrated LLMs, RAG and multi-agent systems into real business workflows.
-- Built recruitment, lead qualification, media automation and document-processing solutions.
-- Providing architecture consulting, MVP development and technical audits.
+### Chief Technology Officer — JOW
 
-![AI Agents](https://img.shields.io/badge/AI%20Agents-312E81?style=flat-square) ![Full Stack](https://img.shields.io/badge/Full%20Stack-4338CA?style=flat-square) ![API Integrations](https://img.shields.io/badge/API%20Integrations-5B21B6?style=flat-square)
+**August 2020 – October 2023 · Media & Digital Transformation**
 
-<br/>
+Rebuilt the media technology stack across web, mobile and streaming. Designed 12 automated digital radio stations and AI-assisted content workflows, supporting over two million monthly sessions.
+
+### Chief Technology Officer — Allégorie Group / Dusens Group
+
+**2019 – 2023 · Enterprise Engineering**
+
+Established the technology department, defined architecture and DevOps practices, and managed a team of 12–16 developers. Delivered enterprise projects for major brands, including Renault Group, Brandt and Faderco.
 
 ### Founder — Phloxify Agency
 
-**Jul 2012 – Present** · Remote
+**July 2012 – Present · Digital Product Development**
 
-Founded a multidisciplinary digital agency delivering custom software, automation and digital transformation.
-
-- Developed SaaS platforms, mobile applications, business management tools and CRM systems.
-- Led remote teams across engineering, design and marketing.
-- Delivered technology solutions across healthcare, retail, logistics, education and other industries.
-
-![Entrepreneurship](https://img.shields.io/badge/Entrepreneurship-312E81?style=flat-square) ![Software Delivery](https://img.shields.io/badge/Software%20Delivery-4338CA?style=flat-square) ![Product Strategy](https://img.shields.io/badge/Product%20Strategy-5B21B6?style=flat-square)
+Founded a multidisciplinary agency delivering SaaS, mobile applications, custom software, automation and digital transformation.
 
 ---
 
-## Achievements
+## Education, Certifications & Technical Leadership
+
+| Credential | Institution |
+| :-- | :-- |
+| Bachelor — IT Systems, Networks & Security | [ESGI, Paris](https://www.esgi.fr/) |
+| BTS — Systems & Network Administration | HIMI |
+| Machine Learning, Data Science & Artificial Intelligence | [GoMyCode](https://gomycode.com/) |
+| Certified Supabase Developer | [Supabase](https://supabase.com/) |
+| Bubble Developer Certification | [Bubble](https://bubble.io/) |
+| CCNA 1 & CCNA 2 coursework | [Cisco Networking Academy](https://www.netacad.com/) |
+| Advanced Industrial Automation — Siemens Step7 | Soneltech |
+| Leadership — The 7 Habits of Highly Effective People | [FranklinCovey](https://www.franklincovey.com/) |
+
+**ADPList technical mentor:** 33 sessions, 990 minutes of mentorship, and Top 50 Community Management recognition (July–September 2026).
+
+[Explore my ADPList profile](https://adplist.org/mentors/amine-medjber)
+
+---
+
+## Let's build the next generation of software.
 
 <div align="center">
 
-| Recognition | Details |
-| :--- | :--- |
-| **ADPList Top 50 Community Management** | Community recognition, Jul – Sep 2026 |
-| **15+ Years in Technology** | Software delivery, AI engineering, infrastructure and technical leadership |
-| **200K+ Mobile App Installations** | JOW iOS and Android applications |
-| **2M+ Monthly Sessions** | JOW digital media ecosystem |
-| **20K+ Registered Medical Professionals** | Tabiblib healthcare platform |
-| **1B+ Profile Discovery Coverage** | Wedey / ARIA talent discovery engine |
-| **33 Published Case Studies** | Elvaz international client portfolio |
-| **33 Mentoring Sessions · 990 Minutes** | [ADPList mentorship](https://adplist.org/mentors/amine-medjber) |
-| **12–16 Developers Managed** | Enterprise engineering team leadership |
+**AI Engineering · Agentic AI · LLM Engineering · Product Architecture · Fractional CTO**
 
-</div>
+Available for remote engineering collaborations, AI product development, technical architecture and technology leadership opportunities.
 
----
+[![Portfolio](./assets/portfolio.svg)](https://amine.app/)
+[![Case Studies](./assets/work.svg)](https://elvaz.agency/references)
+[![LinkedIn](./assets/linkedin.svg)](https://www.linkedin.com/in/amine-medjber-it-digital/)
+[![Contact](./assets/contact.svg)](mailto:contact@elvaz.tech)
 
-## Certifications
-
-<div align="center">
-
-### Cisco Networking Academy
-
-[![CCNA 1 and 2](https://img.shields.io/badge/CCNA%201%20%26%202-312E81?style=for-the-badge&logo=cisco&logoColor=white)](https://www.netacad.com/)
-
-### Supabase
-
-[![Supabase Certified Developer](https://img.shields.io/badge/Supabase%20Certified%20Developer-4338CA?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com/)
-
-### Bubble
-
-[![Bubble Developer Certification](https://img.shields.io/badge/Bubble%20Developer%20Certification-5B21B6?style=for-the-badge&logo=bubble&logoColor=white)](https://bubble.io/)
-
-### GoMyCode
-
-[![Machine Learning, Data Science and AI](https://img.shields.io/badge/Machine%20Learning%20%26%20Data%20Science-6D28D9?style=for-the-badge&logo=python&logoColor=white)](https://gomycode.com/)
-
-### FranklinCovey Academy
-
-[![Leadership Training](https://img.shields.io/badge/Leadership%20%7C%207%20Habits-4338CA?style=for-the-badge)](https://www.franklincovey.com/)
-
-### Soneltech
-
-![Industrial Automation Training](https://img.shields.io/badge/Advanced%20Industrial%20Automation%20%7C%20Siemens%20Step7-5B21B6?style=for-the-badge)
-
-</div>
-
----
-
-## Coding Profiles
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Ama--unix-312E81?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ama-unix)
-[![Malt](https://img.shields.io/badge/Malt-AI%20%26%20Full--Stack%20Engineer-4338CA?style=for-the-badge)](https://www.malt.fr/profile/aminemedjber1)
-[![ADPList](https://img.shields.io/badge/ADPList-Technical%20Mentor-5B21B6?style=for-the-badge)](https://adplist.org/mentors/amine-medjber)
-
-Only confirmed public profiles are listed.
-
-</div>
-
----
-
-## GitHub Analytics
-
-<div align="center">
-
-<a href="https://github.com/Ama-unix">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ama-unix&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C4B5FD&ring_color=7C3AED&cache_seconds=86400" alt="GitHub statistics"/>
-</a>
-<a href="https://github.com/Ama-unix">
-  <img width="49%" src="https://streak-stats.demolab.com?user=Ama-unix&hide_border=true&background=0D1117&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C4B5FD&currStreakNum=EDE9FE&sideNums=EDE9FE&dates=94A3B8" alt="GitHub contribution streak"/>
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/Ama-unix?tab=repositories">
-  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ama-unix&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C4B5FD&cache_seconds=86400" alt="Most used languages in public repositories"/>
-</a>
-
-</div>
-
----
-
-## GitHub Trophies
-
-<div align="center">
-
-<a href="https://github.com/Ama-unix">
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=Ama-unix&theme=discord&no-frame=true&no-bg=true&row=1&column=6&margin-w=12&margin-h=12" alt="GitHub profile trophies"/>
-</a>
-
-</div>
-
----
-
-## Contribution Activity
-
-<div align="center">
-
-<a href="https://github.com/Ama-unix">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ama-unix&bg_color=0D1117&color=C4B5FD&line=8B5CF6&point=EDE9FE&area=true&area_color=312E81&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph"/>
-</a>
-
-</div>
-
----
-
-## Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ama-unix/Ama-unix/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ama-unix/Ama-unix/output/github-contribution-grid-snake.svg"/>
-  <img width="100%" src="https://raw.githubusercontent.com/Ama-unix/Ama-unix/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake"/>
-</picture>
-
-</div>
-
-<details>
-<summary>Contribution snake activation</summary>
-
-The animation requires GitHub Actions to generate the SVG files on the **output** branch. The existing output branch could not be verified. Add the following workflow to the profile repository at `.github/workflows/snake.yml`, then run it once manually:
-
-```yaml
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - name: Generate contribution SVGs
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: Ama-unix
-          outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%237C3AED
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23A78BFA
-
-      - name: Publish SVGs
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_branch: output
-          publish_dir: dist
-```
-
-</details>
-
----
-
-## Current Focus
-
-```yaml
-learning:
-  - Advanced agentic AI architectures
-  - Reliable multi-agent orchestration
-  - Production-grade LLM engineering
-
-building:
-  - Wedey and ARIA recruitment intelligence
-  - LEGION AI engineering infrastructure
-  - Full-stack SaaS and business automation systems
-
-exploring:
-  - Model Context Protocol ecosystems
-  - AI voice and video experiences
-  - Agent-powered software delivery
-
-open_to:
-  - Senior Software Engineering
-  - AI and LLM Engineering
-  - Product Architecture
-  - Fractional CTO engagements
-  - Remote technical collaborations
-```
-
----
-
-## Connect
-
-<div align="center">
-
-[![Gmail](https://img.shields.io/badge/Email-312E81?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@elvaz.tech)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-4338CA?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amine-medjber-it-digital/)
-[![GitHub](https://img.shields.io/badge/GitHub-5B21B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ama-unix)
-[![Portfolio](https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://amine.app/)
-
-<br/>
-
-[![Schedule a Meeting](https://img.shields.io/badge/Schedule%20a%20Meeting-4338CA?style=flat-square&logo=calendly&logoColor=white)](https://calendly.com/amine-medjber/meeting)
-
-</div>
-
----
-
-<div align="center">
-
-*Build software with purpose. Engineer for reliability. Deliver with impact.*
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:5B21B6,100:7C3AED&height=120&section=footer" alt="Footer wave"/>
+[Schedule a meeting](https://calendly.com/amine-medjber/meeting) &nbsp;·&nbsp; [Malt](https://www.malt.fr/profile/aminemedjber1) &nbsp;·&nbsp; [GitHub](https://github.com/Ama-unix)
 
 </div>
